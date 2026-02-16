@@ -1,1 +1,1 @@
-Welcome to the Autosoft wiki!
+Bienvenidos a Autosoft el sistema administrativo a su alcance
