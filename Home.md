@@ -13,7 +13,6 @@ El sistema está organizado en **Gestiones**, cada una con sus propios menús de
 ### Módulos Principales
 
 1. **[Contabilidad](Contabilidad)** - Gestión del plan de cuentas, asientos contables, centros de costos y terceros
-1.1 Ficheros
 2. **[Cajas y Bancos](Cajas-y-Bancos)** - Control de movimientos bancarios y caja
 3. **[Compras y Pagos](Compras-y-Pagos)** - Gestión de proveedores, órdenes de compra y cuentas por pagar
 4. **[Ventas y Cartera](Ventas-y-Cartera)** - Administración de clientes, facturación y cuentas por cobrar
