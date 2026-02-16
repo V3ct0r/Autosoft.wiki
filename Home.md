@@ -7,4 +7,4 @@ Bienvenidos a Autosoft el sistema administrativo a su alcance
 #### Contabilidad
 
 ##### Ficheros
-[Cajas](Cajas)
+[Cajas](/cajas.md)
